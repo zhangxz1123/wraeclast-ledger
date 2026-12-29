@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T01:21:34Z",
-  "data_updated_at": "2026-12-29T01:12:50Z",
+  "generated_at": "2026-12-29T22:55:21Z",
+  "data_updated_at": "2026-12-29T22:47:15Z",
   "repository": "zhangxz1123/wraeclast-ledger",
-  "commit_sha": "5391aa8d369f0f6c0eb2635a15b70674c87d1de5",
+  "commit_sha": "c39777263bf0141bf887a869f56247e4d31fef45",
   "league": {
     "id": "Covens",
     "name": "Covens",
-    "day": 46
+    "day": 47
   },
   "ranked_items": 7891,
   "history_items": 7891,
-  "workflow_run_id": "52422936046",
-  "workflow_run_url": "https://github.com/zhangxz1123/wraeclast-ledger/actions/runs/52422936046"
+  "workflow_run_id": "52630147868",
+  "workflow_run_url": "https://github.com/zhangxz1123/wraeclast-ledger/actions/runs/52630147868"
 }
